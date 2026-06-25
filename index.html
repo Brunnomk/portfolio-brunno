@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfólio - Brunno Xavier de Oliveira</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Cabeçalho com menu. Usei links com # para navegar nas seções da mesma página -->
+    <header>
+      <h1>Brunno Xavier de Oliveira</h1>
+      <p>Meu portfólio online</p>
+
+      <button id="botao-menu">☰ Menu</button>
+
+      <nav id="menu">
+        <a href="#sobre">Sobre mim</a>
+        <a href="#formacao">Formação</a>
+        <a href="#portfolio">Portfólio</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <button id="botao-tema">Tema claro/escuro</button>
+    </header>
+
+    <main>
+      <section id="sobre" class="caixa">
+        <h2>Sobre mim</h2>
+        <p>
+          Olá! Meu nome é Brunno Xavier de Oliveira. Sou estudante de Engenharia de Software e estou aprendendo
+          programação web. Criei este site como atividade prática da disciplina de Fundamentos da Programação Web.
+        </p>
+        <p>
+          Gosto de tecnologia, estudar programação, aprender coisas novas e também gosto de música. Ainda estou no
+          começo, então este portfólio foi feito de forma simples, usando somente HTML, CSS e JavaScript.
+        </p>
+        <p>Meu objetivo é evoluir aos poucos e conseguir criar projetos cada vez melhores durante a faculdade.</p>
+      </section>
+
+      <section id="formacao" class="caixa">
+        <h2>Formação</h2>
+        <ul>
+          <li>Curso: Engenharia de Software</li>
+          <li>Curso complementar: Full Stack Web Development</li>
+          <li>Estudando: HTML, CSS, JavaScript, Java, SQL e lógica de programação</li>
+          <li>Idiomas: Português nativo e Inglês básico/intermediário</li>
+        </ul>
+        <p>
+          Nesta fase estou focando em aprender bem os fundamentos, porque sei que isso é importante para construir uma
+          boa base.
+        </p>
+      </section>
+
+      <section id="portfolio" class="caixa">
+        <h2>Portfólio</h2>
+        <p>Abaixo estão alguns projetos e estudos que posso colocar no meu portfólio:</p>
+
+        <div class="projeto">
+          <h3>Projeto 1 - Página pessoal</h3>
+          <p>Este próprio site foi criado para praticar HTML5, CSS3 e JavaScript.</p>
+          <a href="https://github.com/Brunnomk/portfolio-brunno" target="_blank">Ver no GitHub</a>
+        </div>
+      </section>
+
+      <section id="contato" class="caixa">
+        <h2>Contato</h2>
+        <p>Preencha o formulário abaixo para simular o envio de uma mensagem.</p>
+
+        <form id="form-contato">
+          <label for="nome">Nome:</label>
+          <input type="text" id="nome" name="nome" placeholder="Digite seu nome" />
+
+          <label for="email">E-mail:</label>
+          <input type="email" id="email" name="email" placeholder="exemplo@email.com" />
+
+          <label for="mensagem">Mensagem:</label>
+          <textarea id="mensagem" name="mensagem" rows="5" placeholder="Digite sua mensagem"></textarea>
+
+          <button type="submit">Enviar mensagem</button>
+        </form>
+
+        <p id="resposta-formulario"></p>
+      </section>
+    </main>
+
+    <footer>
+      <p>Portfólio desenvolvido por Brunno Xavier de Oliveira - 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
